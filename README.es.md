@@ -2,6 +2,8 @@
 
 > **Idiomas:** [English](README.MD) | [Español](README.es.md)
 
+[![Tests](https://github.com/andcb/inventory-management-api/actions/workflows/tests.yml/badge.svg)](https://github.com/andcb/inventory-management-api/actions/workflows/tests.yml)
+
 Este proyecto es una aplicación web que permite a los usuarios consultar y gestionar artículos de inventario. El sistema incluye soporte para paginación, filtrado y ordenamiento de los artículos para mejorar la usabilidad. También incluye una interfaz fácil de usar para gestionar el inventario e interactuar con la API del backend.
 
 La API permite realizar operaciones CRUD sobre los artículos del inventario, incluyendo obtener todos los artículos, obtener un artículo por ID, crear nuevos artículos, actualizar artículos existentes y eliminar artículos.
@@ -361,5 +363,14 @@ Las pruebas cubren:
 - El flujo completo de autenticación: estado sin sesión, inicio de sesión y registro que cambian a la vista de inventario, e inicios de sesión fallidos que permanecen en la página de autenticación.
 - Las interacciones del inventario: renderizado, estado vacío, filtrado con debounce y reinicio de página, y confirmación de eliminación.
 - El hook `useInventory`: parámetros de las peticiones, tiempos del debounce y reinicios de página.
+
+### Integración continua
+
+Actualmente se cuenta con 19 pruebas de backend y 19 pruebas de frontend. Cada push y cada pull request ejecuta el flujo de trabajo **Run Tests** de GitHub Actions (`.github/workflows/tests.yml`), que ejecuta ambas suites de pruebas en `ubuntu-latest`:
+
+- **Backend:** `dotnet test backendTests/backendTests.csproj` con el SDK de .NET 8.
+- **Frontend:** `npm ci` seguido de `npm test` (Vitest) con Node.js 20.
+
+También se puede ejecutar el flujo de trabajo manualmente desde la pestaña Actions. Las ejecuciones se cancelan automáticamente cuando se suben nuevos commits a la misma rama o pull request.
 
 Para más información, consulte la documentación oficial de xunit en [https://xunit.net/]
