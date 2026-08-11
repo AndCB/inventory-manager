@@ -2,7 +2,7 @@
 
 > **Idiomas:** [English](README.MD) | [Español](README.es.md)
 
-[![Tests](https://github.com/andcb/inventory-management-api/actions/workflows/tests.yml/badge.svg)](https://github.com/andcb/inventory-management-api/actions/workflows/tests.yml)
+[![Tests](https://github.com/AndCB/inventor-manager/actions/workflows/tests.yml/badge.svg)](https://github.com/AndCB/inventor-manager/actions/workflows/tests.yml)
 
 Este proyecto es una aplicación web que permite a los usuarios consultar y gestionar artículos de inventario. El sistema incluye soporte para paginación, filtrado y ordenamiento de los artículos para mejorar la usabilidad. También incluye una interfaz fácil de usar para gestionar el inventario e interactuar con la API del backend.
 
@@ -118,7 +118,7 @@ npm run dev
 1.  Clone el repositorio:
 
     ```bash
-    git clone https://github.com/andcb/inventory-management-api.git
+    git clone https://github.com/AndCB/inventor-manager.git
     ```
 
 2.  Configure el backend:
