@@ -28,7 +28,6 @@ The API allows you to perform CRUD operations on inventory items, including fetc
 - [Running the Application](#running-the-application)
 - [API Documentation](#api-documentation)
 - [Running Unit Tests](#running-unit-tests)
-- [Deployment (Free Tier)](#deployment-free-tier)
 
 ## Features
 
