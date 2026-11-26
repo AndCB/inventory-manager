@@ -2,7 +2,7 @@
 
 > **Languages:** [English](README.MD) | [Español](README.es.md)
 
-[![Tests](https://github.com/AndCB/inventor-manager/actions/workflows/tests.yml/badge.svg)](https://github.com/AndCB/inventor-manager/actions/workflows/tests.yml)
+[![Tests](https://github.com/AndCB/inventory-manager/actions/workflows/tests.yml/badge.svg)](https://github.com/AndCB/inventory-manager/actions/workflows/tests.yml)
 
 This project is a web-based application that allows users to manage inventory items and viewing inventory records. The system supports pagination, filtering, and sorting of inventory items to enhance usability. It also features an easy-to-use UI for managing inventory and interacting with the backend API.
 The API allows you to perform CRUD operations on inventory items, including fetching all items, fetching an item by ID, creating new items, updating existing items, and deleting items.
@@ -31,11 +31,11 @@ The API allows you to perform CRUD operations on inventory items, including fetc
 
 ## Features
 
-- Retrieve all inventory items with pagination support.
-- Fetch specific inventory items by their unique ID.
-- Add new inventory items to the database.
-- Update existing inventory items.
-- Delete inventory items from the database.
+- Retrieve all y items with pagination support.
+- Fetch specific y items by their unique ID.
+- Add new y items to the database.
+- Update existing y items.
+- Delete y items from the database.
 - User registration and login with JWT authentication.
 - Write operations (create, update, delete) are protected and require a valid token.
 - Real-time feedback using snackbars for user actions
