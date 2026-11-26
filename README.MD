@@ -15,6 +15,12 @@ The API allows you to perform CRUD operations on inventory items, including fetc
   > Hosted on Azure: React frontend on Azure Static Web Apps, .NET backend on Azure App Service (F1), and Azure SQL Database.
   > The backend may take a few seconds to respond on first load.
 
+## Screenshots
+
+![Login page](img/sc1.png)
+
+![Main page](img/sc2.png)
+
 ## Table of Contents
 
 - [Features](#features)

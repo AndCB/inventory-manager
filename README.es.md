@@ -16,6 +16,12 @@ La API permite realizar operaciones CRUD sobre los artículos del inventario, in
   > Alojado en Azure: frontend de React en Azure Static Web Apps, backend de .NET en Azure App Service (F1) y Azure SQL Database.
   > El backend puede tardar unos segundos en responder en la primera carga.
 
+## Capturas de pantalla
+
+![Pagina de inicio de sesion](img/sc1.png)
+
+![Pagina principal](img/sc2.png)
+
 ## Tabla de contenidos
 
 - [Características](#características)
