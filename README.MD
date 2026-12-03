@@ -37,11 +37,11 @@ The API allows you to perform CRUD operations on inventory items, including fetc
 
 ## Features
 
-- Retrieve all y items with pagination support.
-- Fetch specific y items by their unique ID.
-- Add new y items to the database.
-- Update existing y items.
-- Delete y items from the database.
+- Retrieve all inventory items with pagination support.
+- Fetch specific inventory items by their unique ID.
+- Add new inventory items to the database.
+- Update existing inventory items.
+- Delete inventory items from the database.
 - User registration and login with JWT authentication.
 - Write operations (create, update, delete) are protected and require a valid token.
 - Real-time feedback using snackbars for user actions
