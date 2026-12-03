@@ -7,14 +7,6 @@
 This project is a web-based application that allows users to manage inventory items and viewing inventory records. The system supports pagination, filtering, and sorting of inventory items to enhance usability. It also features an easy-to-use UI for managing inventory and interacting with the backend API.
 The API allows you to perform CRUD operations on inventory items, including fetching all items, fetching an item by ID, creating new items, updating existing items, and deleting items.
 
-## Live Demo
-
- - **App:** https://icy-tree-0dc80d31e.7.azurestaticapps.net/
- - **API:** https://inv-man-b0gfatatf7h0bkc4.westus3-01.azurewebsites.net 
-
-  > Hosted on Azure: React frontend on Azure Static Web Apps, .NET backend on Azure App Service (F1), and Azure SQL Database.
-  > The backend may take a few seconds to respond on first load.
-
 ## Screenshots
 
 ![Login page](img/sc1.png)
@@ -120,7 +112,7 @@ npm run dev
 1.  Clone the repository:
 
     ```bash
-    git clone https://github.com/AndCB/inventor-manager.git
+    git clone https://github.com/AndCB/inventory-manager.git
     ```
 
 2.  Setup the backend:
